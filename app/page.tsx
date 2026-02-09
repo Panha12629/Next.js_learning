@@ -1,0 +1,27 @@
+import { Navbar } from "@/components/navbar"
+import { HeroSection } from "@/components/hero-section"
+import { ServicesSection } from "@/components/services-section"
+import { AboutSection } from "@/components/about-section"
+import { PricingSection } from "@/components/pricing-section"
+import { TestimonialsSection } from "@/components/testimonials-section"
+import { FaqSection } from "@/components/faq-section"
+import { ContactSection } from "@/components/contact-section"
+import { Footer } from "@/components/footer"
+
+export default function Page() {
+  return (
+    <div className="flex min-h-screen flex-col">
+      <Navbar />
+      <main>
+        <HeroSection />
+        <ServicesSection />
+        <AboutSection />
+        <PricingSection />
+        <TestimonialsSection />
+        <FaqSection />
+        <ContactSection />
+      </main>
+      <Footer />
+    </div>
+  )
+}
